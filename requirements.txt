@@ -1,0 +1,4 @@
+# Core dependencies for Local AI Agent with Ollama
+requests>=2.31.0      # HTTP client for Ollama API
+pyyaml>=6.0           # YAML parser for skill frontmatter
+pandas>=2.0.0         # Data analysis for movie_analyzer skill
